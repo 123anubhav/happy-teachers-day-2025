@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Teachers' Day 2025</title>
+
+    <!-- SEO Meta Tags for Social Media Sharing -->
+    <meta name="description" content="Celebrating Teachers' Day 2025 with an interactive tribute to the heroes who shape our future. Light candles and honor our amazing teachers!">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/123anubhav/happy-teachers-day-2025">
+    <meta property="og:title" content="Happy Teachers' Day 2025">
+    <meta property="og:description" content="Celebrating Teachers' Day 2025 with an interactive tribute to the heroes who shape our future. Light candles and honor our amazing teachers!">
+    <meta property="og:image" content="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/teachers-day-2025.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://github.com/123anubhav/happy-teachers-day-2025">
+    <meta property="twitter:title" content="Happy Teachers' Day 2025">
+    <meta property="twitter:description" content="Celebrating Teachers' Day 2025 with an interactive tribute to the heroes who shape our future. Light candles and honor our amazing teachers!">
+    <meta property="twitter:image" content="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/teachers-day-2025.png">
+
+    <!-- Favicon and Icons -->
+    <!-- Standard Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/favicon-16x16.png">
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/apple-touch-icon.png">
+
+    <!-- Android/Chrome Icons -->
+    <link rel="icon" type="image/png" sizes="192x192" href="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/android-chrome-512x512.png">
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="https://raw.githubusercontent.com/113anubhav/happy-teachers-day-2025/main/site.webmanifest">
+
+    <!-- Theme Color for Mobile Browsers -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="msapplication-TileColor" content="#667eea">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="floating-books" style="top: 10%; left: 10%;">📚</div>
+        <div class="floating-books" style="top: 20%; right: 20%; animation-delay: -2s;">✏️</div>
+        <div class="floating-books" style="bottom: 30%; left: 15%; animation-delay: -4s;">🍎</div>
+        <div class="floating-books" style="top: 40%; right: 10%; animation-delay: -1s;">📖</div>
+        <div class="floating-books" style="bottom: 20%; right: 30%; animation-delay: -3s;">🎓</div>
+        <div class="floating-books" style="top: 60%; left: 5%; animation-delay: -5s;">🌟</div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <h1 class="main-title">Happy Teachers' Day</h1>
+        <p class="subtitle">Celebrating the heroes who shape our future ✨</p>
+    </header>
+
+    <!-- Cards Section -->
+    <section class="cards-container">
+        <div class="card" onclick="createRipple(event, this)">
+            <span class="card-icon">👩‍🏫</span>
+            <h3 class="card-title">Inspiring Minds</h3>
+            <p class="card-text">Teachers ignite curiosity and guide us toward knowledge, turning every lesson into a journey of discovery and wonder.</p>
+        </div>
+
+        <div class="card" onclick="createRipple(event, this)">
+            <span class="card-icon">💡</span>
+            <h3 class="card-title">Building Dreams</h3>
+            <p class="card-text">With patience and wisdom, teachers help us build our dreams and reach for the stars, one step at a time.</p>
+        </div>
+
+        <div class="card" onclick="createRipple(event, this)">
+            <span class="card-icon">🌟</span>
+            <h3 class="card-title">Shaping Tomorrow</h3>
+            <p class="card-text">Every teacher plants seeds of knowledge that bloom into the leaders, innovators, and thinkers of tomorrow.</p>
+        </div>
+    </section>
+
+    <!-- Interactive Candle Section -->
+    <section class="candle-section">
+        <div class="candle-message">
+            Light candles to honor our beloved teachers 🕯️
+        </div>
+        
+        <div class="candles-container">
+            <div class="candle-wrapper">
+                <div class="candle" onclick="lightCandle(this, event)">
+                    <div class="candle-glow"></div>
+                    <div class="flame"></div>
+                    <div class="candle-wick"></div>
+                    <div class="candle-body"></div>
+                    <div class="sparks"></div>
+                </div>
+                <div class="candle-controls">
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'light')">🔥</button>
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'extinguish')">💨</button>
+                </div>
+            </div>
+            
+            <div class="candle-wrapper">
+                <div class="candle" onclick="lightCandle(this, event)">
+                    <div class="candle-glow"></div>
+                    <div class="flame"></div>
+                    <div class="candle-wick"></div>
+                    <div class="candle-body"></div>
+                    <div class="sparks"></div>
+                </div>
+                <div class="candle-controls">
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'light')">🔥</button>
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'extinguish')">💨</button>
+                </div>
+            </div>
+            
+            <div class="candle-wrapper">
+                <div class="candle" onclick="lightCandle(this, event)">
+                    <div class="candle-glow"></div>
+                    <div class="flame"></div>
+                    <div class="candle-wick"></div>
+                    <div class="candle-body"></div>
+                    <div class="sparks"></div>
+                </div>
+                <div class="candle-controls">
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'light')">🔥</button>
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'extinguish')">💨</button>
+                </div>
+            </div>
+            
+            <div class="candle-wrapper">
+                <div class="candle" onclick="lightCandle(this, event)">
+                    <div class="candle-glow"></div>
+                    <div class="flame"></div>
+                    <div class="candle-wick"></div>
+                    <div class="candle-body"></div>
+                    <div class="sparks"></div>
+                </div>
+                <div class="candle-controls">
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'light')">🔥</button>
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'extinguish')">💨</button>
+                </div>
+            </div>
+            
+            <div class="candle-wrapper">
+                <div class="candle" onclick="lightCandle(this, event)">
+                    <div class="candle-glow"></div>
+                    <div class="flame"></div>
+                    <div class="candle-wick"></div>
+                    <div class="candle-body"></div>
+                    <div class="sparks"></div>
+                </div>
+                <div class="candle-controls">
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'light')">🔥</button>
+                    <button class="candle-btn" onclick="toggleCandle(this.parentElement.parentElement, 'extinguish')">💨</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="master-controls">
+            <button class="light-button" onclick="lightAllCandles()">
+                🕯️ Light All Candles ✨
+            </button>
+            <button class="extinguish-button" onclick="extinguishAllCandles()">
+                💨 Extinguish All 🌙
+            </button>
+        </div>
+        
+        <div style="margin-top: 2rem; font-size: 1.4rem; color: #fff; opacity: 0.9; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">
+            Thank you for making learning magical! 🌟
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>With gratitude and respect for all the amazing teachers 🙏</p>
+        <p>Happy Teachers' Day 2025</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">Created with ❤️ by Anubhav</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
